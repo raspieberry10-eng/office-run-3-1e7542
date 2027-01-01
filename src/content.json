@@ -1,0 +1,121 @@
+{
+  "brand": "Form & Hearth",
+  "tagline": "Modular furniture, shaped around your home.",
+  "theme": "emerald",
+  "notice": "",
+  "hero": {
+    "title": "Furniture that fits your space and your life",
+    "text": "Explore curated pieces you can configure by size, finish and modular add-ons. Choose your favourites, add them to your cart and send your order details when you are ready.",
+    "cta": "Explore furniture"
+  },
+  "highlights": [
+    {
+      "icon": "🛋️",
+      "title": "Made to configure",
+      "text": "Consider sizes, finishes and modular add-ons as you build a combination for your room."
+    },
+    {
+      "icon": "🧱",
+      "title": "Curated, not overwhelming",
+      "text": "A focused selection helps you compare designs and find pieces that work well together."
+    },
+    {
+      "icon": "💬",
+      "title": "A human point of contact",
+      "text": "Send a message with a question about a product or your plans before placing an order."
+    }
+  ],
+  "services": [
+    {
+      "icon": "🛋️",
+      "title": "Sofas and seating",
+      "text": "Explore seating options and consider configurations suited to everyday living and entertaining."
+    },
+    {
+      "icon": "🍽️",
+      "title": "Dining furniture",
+      "text": "Find tables, chairs and coordinating pieces for meals, work and gatherings."
+    },
+    {
+      "icon": "🛏️",
+      "title": "Bedroom furniture",
+      "text": "Browse bed frames, bedside pieces and storage designed to create a restful room."
+    },
+    {
+      "icon": "📚",
+      "title": "Storage and shelving",
+      "text": "Compare modular storage and shelving for books, displays and everyday essentials."
+    },
+    {
+      "icon": "🎨",
+      "title": "Sizes and finishes",
+      "text": "Review available configuration choices to match proportions, colours and materials to your interior."
+    },
+    {
+      "icon": "🧩",
+      "title": "Modular add-ons",
+      "text": "Build on selected designs with compatible modules and components as your needs change."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Choose your pieces",
+      "text": "Explore the collection and select the products, sizes, finishes and add-ons you want."
+    },
+    {
+      "title": "Build your cart",
+      "text": "Add your selections to the cart and review your choices before ordering."
+    },
+    {
+      "title": "Send your order",
+      "text": "Provide your name, phone number, address and an optional email address, or send us a message instead."
+    }
+  ],
+  "about": {
+    "title": "Modern design with practical purpose",
+    "paragraphs": [
+      "Form & Hearth brings a considered approach to furniture shopping, pairing approachable contemporary design with attention to materials, proportions and workmanship. Our collection focuses on adaptable pieces that can support changing rooms and routines.",
+      "Our digital-first store keeps browsing and ordering straightforward. You can configure your choices online, build a cart and send your details for an order, or get in touch with a question."
+    ],
+    "values": [
+      {
+        "icon": "🪵",
+        "title": "Thoughtful craft",
+        "text": "We pay attention to construction, finishes and the details you encounter every day."
+      },
+      {
+        "icon": "🧩",
+        "title": "Useful flexibility",
+        "text": "Configurable and modular options help furniture respond to real spaces and evolving needs."
+      },
+      {
+        "icon": "🤝",
+        "title": "Clear communication",
+        "text": "We aim for straightforward product information and an ordering process without unnecessary steps."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "How do I place an order?",
+      "a": "Add products to your cart, then submit your order with your name, phone number, address and an optional email address."
+    },
+    {
+      "q": "Can I configure furniture before ordering?",
+      "a": "Yes. Where a product offers configuration choices, review its size, finish and modular add-on options and select the combination you want."
+    },
+    {
+      "q": "Can I ask a question before ordering?",
+      "a": "Yes. Use the message option to send your question and include relevant product details so your enquiry is clear."
+    },
+    {
+      "q": "Can I pay, change or cancel an order online?",
+      "a": "No. The online ordering process is for submitting your cart and contact details; use the message option for questions about your order."
+    }
+  ],
+  "contact": {
+    "title": "Talk to us about your space",
+    "text": "Send a message with your furniture question, or place an order with your delivery details when you are ready."
+  },
+  "look": "bold"
+}
